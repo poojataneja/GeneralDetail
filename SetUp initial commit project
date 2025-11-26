@@ -1,0 +1,14 @@
+
+Steps to make the repo in git 
+keep your local project folder in your machine.
+Login to youir github account , craete repo, open the repo you will find the repo URL 
+Go to your proejct folder in your machinbe open the cmd prompt there over there execute one by one below command
+git init
+git remote add origin https://github.com/yourusername/your-repo.git
+To verify -git remote -v
+git add .
+git commit -m "Initial project upload"
+git branch -M main
+git push -u origin main, if you get any error reporsitory not foiund then go to your credential manager ->windows credential -> delete all related to github.com then again run the below command-
+git push -u origin main then it will ask for teh authentication then authenticate and it will push
+token- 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
